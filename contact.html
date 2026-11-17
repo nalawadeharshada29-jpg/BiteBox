@@ -22,9 +22,9 @@
             <a href="contact.html">Contact</a>
         </nav>
      </header>
-
+      
         <main>
-       <section>
+       <!-- <section> -->
         <h2> Visit Our Website </h2>
         <p>
             
@@ -34,7 +34,87 @@
      </a>
 
      </p>
-       </section>
-        </main>
+       <!-- </section> -->
 
-</body>
+       <hr>
+       <h2>Customer Registration and Order Form</h2>
+       <form>
+        <h3>customer Information</h3>
+        <label for="fullname">Full Name</label><br>
+        <input type="text" name="fullname" id="full name" placeholder="Enter full name"><br><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email" placeholder="Enter Email"><br><br>
+
+        <label for="password">Password</label><br>
+        <input type="password" name="password" id="password" placeholder="Enter Password"><br><br>
+
+        <label for="phone">Phone Number</label><br>
+        <input type="text" name="phone" id="phone" placeholder="Enter Phone Number"><br><br>
+
+        <h3>Order Information</h3>
+        <label for="quantity">Quantity</label>
+        <input type="number" name="quantity" id="quantity" placeholder="Enter Quantity"> <br><br>
+
+        <label for="delivery Date">Preferred Delivery Date</label>
+        <input type="date" name="delivery_date" id="delivery_date"> <br><br>
+        
+        <label for="food">Select Food Item</label><br>
+        <select name="food" id="food">
+            <option value="pizza">Veg Pizza</option>
+            <option value="burger">Cheese Burger</option>
+            <option value="sandwich">Sandwich</option>
+            <option value="brownie">chocolate Brownie</option>
+            <option value="pasta">white Sauce Pasta</option>
+          </select><br><br>
+
+          <h3>Payment Information</h3>
+ 
+          <input type="radio" id="cash" name="payment">
+          <label for="cash"> Cash </label>
+           <br>
+ 
+          <input type="radio" id="card" name="payment">
+          <label for="card"> Card </label>
+          <br>
+ 
+          <input type="radio" id="upi" name="payment">
+          <label for="upi">UPI </label>
+          <br><br>
+           
+          	
+          <h3> Extras </h3>
+          <input type="checkbox" id="cheese" name="extras">
+          <label for="cheese"> Extra Cheese </label>
+          <br>
+ 
+          <input type="checkbox" id="drink" name="extras">
+           <label for="drink"> Cold Drink </label>
+           <br>
+ 
+          <input type="checkbox" id="dessert" name="extras">
+          <label for="dessert"> Dessert </label>
+         <br><br>
+         <h3>Delivery Instructions </h3>
+ 
+          <label for="address">
+ 
+Delivery Address
+ 
+          </label>
+ 
+          <br>
+ 
+          <textarea id="address" name="address" rows="5" cols="40">
+          </textarea>
+ 
+          <br><br>
+           <input type="submit" value="Place Order">
+ 
+           <input type="reset" value="Clear Form">
+        
+
+          </form>
+          </main>
+
+         </body>
